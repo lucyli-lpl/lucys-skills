@@ -31,4 +31,4 @@ ln -s "$(pwd)/skills/<skill-name>" ~/.agents/skills/<skill-name>
 
 | Skill | 简介 |
 | --- | --- |
-| *(待添加)* | - |
+| [mascot-character-design](skills/mascot-character-design/) | 设计原创 Q 版形象、桌宠和 AI 人设：暖调贴纸感画风规范、识别锚点、生图提示词模板（推荐 GPT Image 2.6）、动作系列、审图清单和透明背景抠图脚本 |

@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python / Node temporary files
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.log
